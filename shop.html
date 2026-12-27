@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop — BITEORA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="shortcut icon" href="/assets/logo.png" type="image/x-icon">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="container nav-inner">
+    <a href="index.html" class="logo">
+      <img src="assets/logo.png" alt="BITEORA" class="logo-img" onerror="this.style.display='none';this.nextElementSibling.style.display='inline-flex';" />
+      <span class="logo-badge" style="display:none;">B</span>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html" class="">HOME</a>
+      <a href="shop.html" class="active">SHOP</a>
+      <a href="product.html?flavor=cocoa" class="">FLAVOURS</a>
+      <a href="universe.html" class="">UNIVERSE</a>
+    </nav>
+    <button class="cart-btn" onclick="openCart()">CART (<span id="cartCount">0</span>)</button>
+  </div>
+</header>
+
+
+<section class="section section-cream">
+  <div class="container">
+    <h1 class="section-title">SHOP BITEORA</h1>
+    <p class="section-sub">Resealable pouches of 4 energy bites. Every flavour is PKR 250.</p>
+    <div class="grid-3">
+      <div class="card">
+        <img class="card-img" src="assets/Energy_bites_with_cocoa_de1c70b8.jpg" alt="Cocoa" onerror="this.style.background='#713D25'" />
+        <span class="price-pill">PKR 250 &bull; 4 BITES</span>
+        <h3>COCOA</h3>
+        <p>Rich chocolate & cocoa flavour.</p>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button class="btn btn-pink" onclick="addToCart('cocoa')">ADD</button>
+          <a class="btn btn-black" href="product.html?flavor=cocoa">DETAILS</a>
+        </div>
+      </div>
+      <div class="card">
+        <img class="card-img" src="assets/Energy_bites_with_coconut_flakes_030c1980.jpg" alt="Coconut" onerror="this.style.background='#08C7E8'" />
+        <span class="price-pill">PKR 250 &bull; 4 BITES</span>
+        <h3>COCONUT</h3>
+        <p>Coconut-coated energy bites.</p>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button class="btn btn-cyan" onclick="addToCart('coconut')">ADD</button>
+          <a class="btn btn-black" href="product.html?flavor=coconut">DETAILS</a>
+        </div>
+      </div>
+      <div class="card">
+        <img class="card-img" src="assets/Energy_bites_with_chopped_peanuts_104d9322.jpg" alt="Peanut Crunch" onerror="this.style.background='#FFE52E'" />
+        <span class="price-pill">PKR 250 &bull; 4 BITES</span>
+        <h3>PEANUT CRUNCH</h3>
+        <p>Crunchy peanut texture energy bites.</p>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button class="btn btn-yellow" onclick="addToCart('peanut')">ADD</button>
+          <a class="btn btn-black" href="product.html?flavor=peanut">DETAILS</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>BITEORA — Little Bites. Big Energy. &bull; PKR 250 per pouch (Pack of 4 Bites)</p>
+  </div>
+</footer>
+
+<div id="drawerBackdrop" class="drawer-backdrop" onclick="closeCart()"></div>
+<aside id="cartDrawer" class="cart-drawer">
+  <div class="cart-header">
+    <h3>YOUR CART</h3>
+    <button class="btn btn-black" style="padding:6px 12px;" onclick="closeCart()">X</button>
+  </div>
+  <div id="cartItems" class="cart-items"></div>
+  <div class="cart-footer">
+    <div style="display:flex;justify-content:space-between;font-family:Bungee,sans-serif;font-size:1.2rem;margin-bottom:14px;">
+      <span>SUBTOTAL</span>
+      <span id="cartSubtotal">PKR 0</span>
+    </div>
+    <button class="btn btn-pink" style="width:100%;" onclick="openCheckoutModal()">PROCEED TO ORDER</button>
+  </div>
+</aside>
+
+<div id="checkoutModal" class="modal" onclick="if(event.target===this) closeCheckoutModal()">
+  <div class="modal-box">
+    <h2 style="font-size:2rem;margin-bottom:12px;">ONLINE ORDERS STARTING SOON!</h2>
+    <p style="font-weight:700;margin-bottom:24px;">We are putting the finishing touches on our checkout. Stay tuned — BITEORA pouches (PKR 250 / pack of 4 bites) are launching online soon!</p>
+    <button class="btn btn-black" onclick="closeCheckoutModal()">GOT IT</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
