@@ -344,3 +344,15 @@ footer {
 @media (max-width: 860px) {
   .story-chapter { grid-template-columns: 1fr; }
 }
+
+@media (max-width: 768px) {
+  /* Hide FLAVOURS link */
+  .nav-links a[href*="product.html"] {
+    display: none;
+  }
+
+  /* Hide logo */
+  .logo {
+    display: none;
+  }
+}
