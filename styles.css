@@ -1052,3 +1052,33 @@ footer {
     font-size: 0.75rem;
   }
 }
+
+/* FORM SUBMISSION FEEDBACK */
+
+.form-message {
+  display: none;
+  padding: 14px;
+  margin-top: 18px;
+  border: 2px solid #111;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.form-message.success {
+  display: block;
+  background: #BDECC9;
+  color: #14532D;
+}
+
+.form-message.error {
+  display: block;
+  background: #FFD1D1;
+  color: #991B1B;
+}
+
+.bulk-submit-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
