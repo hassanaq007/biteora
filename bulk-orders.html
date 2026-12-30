@@ -1,279 +1,255 @@
-
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Bulk & Event Orders — BITEORA</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bulk & Event Orders — BITEORA</title>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Space+Grotesk:wght@500;700&display=swap"
+        rel="stylesheet">
 
-  <link rel="stylesheet" href="styles.css" />
-  <link rel="shortcut icon" href="/assets/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="shortcut icon" href="/assets/logo.png" type="image/x-icon">
 </head>
 
 <body>
 
-<!-- NAVIGATION -->
-<header class="navbar">
-  <div class="container nav-inner">
+    <!-- NAVIGATION -->
+    <header class="navbar">
+        <div class="container nav-inner">
 
-    <a href="index.html" class="logo">
-      <img src="assets/logo.png" alt="BITEORA" class="logo-img"
-        onerror="this.style.display='none';this.nextElementSibling.style.display='inline-flex';" />
-      <span class="logo-badge" style="display:none;">B</span>
-    </a>
+            <a href="index.html" class="logo">
+                <img src="assets/logo.png" alt="BITEORA" class="logo-img"
+                    onerror="this.style.display='none';this.nextElementSibling.style.display='inline-flex';" />
+                <span class="logo-badge" style="display:none;">B</span>
+            </a>
 
-    <nav class="nav-links">
-      <a href="index.html">HOME</a>
-      <a href="shop.html">SHOP</a>
-      <a href="product.html?flavor=cocoa">FLAVOURS</a>
-      <a href="universe.html">UNIVERSE</a>
-    </nav>
+            <nav class="nav-links">
+                <a href="index.html">HOME</a>
+                <a href="shop.html">SHOP</a>
+                <a href="product.html?flavor=cocoa">FLAVOURS</a>
+                <a href="universe.html">UNIVERSE</a>
+            </nav>
 
-    <a href="shop.html" class="btn btn-black nav-back-btn">← BACK</a>
+            <a href="shop.html" class="btn btn-black nav-back-btn">← BACK</a>
 
-  </div>
-</header>
-
-
-<!-- HERO SECTION -->
-<section class="bulk-page-hero">
-  <div class="container bulk-hero-inner">
-
-    <div class="bulk-hero-content">
-
-      <span class="bulk-tag">BITEORA FOR EVERY OCCASION</span>
-
-      <h1>
-        GOOD BITES.<br>
-        BIG GATHERINGS.
-      </h1>
-
-      <p>
-        Got something big coming up? Make it extra special with BITEORA!
-        From birthdays and weddings to corporate gatherings and
-        special celebrations, we've got the little bites to make it memorable.
-      </p>
-
-      <a href="#bulk-enquiry" class="btn btn-pink">
-        LET'S TALK BULK ORDERS →
-      </a>
-
-    </div>
-
-    <div class="bulk-hero-visual">
-
-      <div class="bulk-hero-image">
-        <img
-          src="assets/Energy_bites_with_cocoa_de1c70b8.jpg"
-          alt="BITEORA chocolate energy bites"
-        />
-      </div>
-
-      <div class="bulk-hero-sticker">
-        MADE<br>FOR<br>SHARING!
-      </div>
-
-      <div class="bulk-hero-caption">
-        LITTLE BITES.<br>BIG MOMENTS.
-      </div>
-
-    </div>
-
-  </div>
-</section>
-
-
-
-<!-- OCCASIONS SECTION -->
-<section class="section section-cream">
-  <div class="container">
-
-    <h2 class="section-title">MADE FOR SHARING!</h2>
-
-    <p class="section-sub">
-      Big celebrations or small gatherings, BITEORA brings
-      something delicious to every occasion.
-    </p>
-
-    <div class="grid-3">
-
-      <div class="card">
-        <h3>CELEBRATIONS</h3>
-        <p>
-          Birthdays, weddings, anniversaries and all those
-          special moments worth celebrating.
-        </p>
-      </div>
-
-      <div class="card">
-        <h3>CORPORATE EVENTS</h3>
-        <p>
-          Give your office gatherings, meetings and corporate
-          events a delicious little addition.
-        </p>
-      </div>
-
-      <div class="card">
-        <h3>UNIVERSITY & SOCIAL EVENTS</h3>
-        <p>
-          From university events to private parties and
-          community gatherings, we've got you covered.
-        </p>
-      </div>
-
-    </div>
-
-  </div>
-</section>
-
-
-<!-- ENQUIRY SECTION -->
-<section class="bulk-enquiry-section" id="bulk-enquiry">
-  <div class="container bulk-enquiry-inner">
-
-    <div class="bulk-enquiry-intro">
-
-      <span class="bulk-tag">LET'S MAKE IT HAPPEN!</span>
-
-      <h2>HAVE A BIG ORDER IN MIND?</h2>
-
-      <p>
-        Tell us a little about what you're planning.
-        Fill out the enquiry form and we'll get in touch
-        to discuss your requirements.
-      </p>
-
-      <p>
-        Whether you need a few dozen bites or a larger
-        quantity, we'd love to hear from you!
-      </p>
-
-    </div>
-
-
-    <!-- ENQUIRY FORM -->
-    <div class="bulk-form-wrapper">
-
-      <h3>YOUR ENQUIRY</h3>
-
-      <form id="bulkEnquiryForm">
-
-        <div class="bulk-form-group">
-          <label for="customerName">FULL NAME *</label>
-          <input
-            type="text"
-            id="customerName"
-            name="customerName"
-            placeholder="Enter your name"
-            required
-          />
         </div>
+    </header>
 
 
-        <div class="bulk-form-group">
-          <label for="customerEmail">EMAIL ADDRESS *</label>
-          <input
-            type="email"
-            id="customerEmail"
-            name="customerEmail"
-            placeholder="Enter your email"
-            required
-          />
+    <!-- HERO SECTION -->
+    <section class="bulk-page-hero">
+        <div class="container bulk-hero-inner">
+
+            <div class="bulk-hero-content">
+
+                <span class="bulk-tag">BITEORA FOR EVERY OCCASION</span>
+
+                <h1>
+                    GOOD BITES.<br>
+                    BIG GATHERINGS.
+                </h1>
+
+                <p>
+                    Got something big coming up? Make it extra special with BITEORA!
+                    From birthdays and weddings to corporate gatherings and
+                    special celebrations, we've got the little bites to make it memorable.
+                </p>
+
+                <a href="#bulk-enquiry" class="btn btn-pink">
+                    LET'S TALK BULK ORDERS →
+                </a>
+
+            </div>
+
+            <div class="bulk-hero-visual">
+
+                <div class="bulk-hero-image">
+                    <img src="assets/Energy_bites_with_cocoa_de1c70b8.jpg" alt="BITEORA chocolate energy bites" />
+                </div>
+
+                <div class="bulk-hero-sticker">
+                    MADE<br>FOR<br>SHARING!
+                </div>
+
+                <div class="bulk-hero-caption">
+                    LITTLE BITES.<br>BIG MOMENTS.
+                </div>
+
+            </div>
+
         </div>
+    </section>
 
 
-        <div class="bulk-form-group">
-          <label for="customerPhone">CONTACT NUMBER *</label>
-          <input
-            type="tel"
-            id="customerPhone"
-            name="customerPhone"
-            placeholder="Enter your contact number"
-            required
-          />
+
+    <!-- OCCASIONS SECTION -->
+    <section class="section section-cream">
+        <div class="container">
+
+            <h2 class="section-title">MADE FOR SHARING!</h2>
+
+            <p class="section-sub">
+                Big celebrations or small gatherings, BITEORA brings
+                something delicious to every occasion.
+            </p>
+
+            <div class="grid-3">
+
+                <div class="card">
+                    <h3>CELEBRATIONS</h3>
+                    <p>
+                        Birthdays, weddings, anniversaries and all those
+                        special moments worth celebrating.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>CORPORATE EVENTS</h3>
+                    <p>
+                        Give your office gatherings, meetings and corporate
+                        events a delicious little addition.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>UNIVERSITY & SOCIAL EVENTS</h3>
+                    <p>
+                        From university events to private parties and
+                        community gatherings, we've got you covered.
+                    </p>
+                </div>
+
+            </div>
+
         </div>
+    </section>
 
 
-        <div class="bulk-form-group">
-          <label for="orderType">WHAT ARE YOU LOOKING FOR? *</label>
+    <!-- ENQUIRY SECTION -->
+    <section class="bulk-enquiry-section" id="bulk-enquiry">
+        <div class="container bulk-enquiry-inner">
 
-          <select id="orderType" name="orderType" required>
-            <option value="" disabled selected>Select order type</option>
-            <option value="Bulk Order">General Bulk Order</option>
-            <option value="Birthday">Birthday / Celebration</option>
-            <option value="Wedding">Wedding / Anniversary</option>
-            <option value="Corporate Event">Corporate Event</option>
-            <option value="University Event">University / Social Event</option>
-            <option value="Other">Other</option>
-          </select>
+            <div class="bulk-enquiry-intro">
+
+                <span class="bulk-tag">LET'S MAKE IT HAPPEN!</span>
+
+                <h2>HAVE A BIG ORDER IN MIND?</h2>
+
+                <p>
+                    Tell us a little about what you're planning.
+                    Fill out the enquiry form and we'll get in touch
+                    to discuss your requirements.
+                </p>
+
+                <p>
+                    Whether you need a few dozen bites or a larger
+                    quantity, we'd love to hear from you!
+                </p>
+
+            </div>
+
+
+            <!-- ENQUIRY FORM -->
+            <div class="bulk-form-wrapper">
+
+                <h3>YOUR ENQUIRY</h3>
+
+                <form id="bulkEnquiryForm" action="https://formsubmit.co/bomifod569@beykoo.com" method="POST">
+                    <!-- FormSubmit settings -->
+
+                    <input type="hidden" name="_subject" value="New BITEORA Bulk / Event Order Enquiry!">
+                    <input type="hidden" name="_template" value="table">
+                    <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+
+                    <div class="bulk-form-group">
+                        <label for="customerName">FULL NAME *</label>
+                        <input type="text" id="customerName" name="customerName" placeholder="Enter your name"
+                            required />
+                    </div>
+
+
+                    <div class="bulk-form-group">
+                        <label for="customerEmail">EMAIL ADDRESS *</label>
+                        <input type="email" id="customerEmail" name="email" placeholder="Enter your email"
+                            required />
+                    </div>
+
+
+                    <div class="bulk-form-group">
+                        <label for="customerPhone">CONTACT NUMBER *</label>
+                        <input type="tel" id="customerPhone" name="customerPhone"
+                            placeholder="Enter your contact number" required />
+                    </div>
+
+
+                    <div class="bulk-form-group">
+                        <label for="orderType">WHAT ARE YOU LOOKING FOR? *</label>
+
+                        <select id="orderType" name="orderType" required>
+                            <option value="" disabled selected>Select order type</option>
+                            <option value="Bulk Order">General Bulk Order</option>
+                            <option value="Birthday">Birthday / Celebration</option>
+                            <option value="Wedding">Wedding / Anniversary</option>
+                            <option value="Corporate Event">Corporate Event</option>
+                            <option value="University Event">University / Social Event</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+
+
+                    <div class="bulk-form-group">
+                        <label for="orderQuantity">ESTIMATED QUANTITY</label>
+
+                        <input type="number" id="orderQuantity" name="orderQuantity" placeholder="e.g. 100 pieces"
+                            min="1" />
+                    </div>
+
+
+                    <div class="bulk-form-group">
+                        <label for="eventDate">EVENT / REQUIRED DATE</label>
+
+                        <input type="date" id="eventDate" name="eventDate" />
+                    </div>
+
+
+                    <div class="bulk-form-group">
+                        <label for="orderDetails">TELL US MORE ABOUT YOUR REQUIREMENTS</label>
+
+                        <textarea id="orderDetails" name="orderDetails" rows="4"
+                            placeholder="Tell us about your event, preferred flavours or any other requirements..."></textarea>
+                    </div>
+
+
+                    <button type="submit" class="btn btn-pink bulk-submit-btn">
+                        SEND MY ENQUIRY →
+                    </button>
+
+                    <p class="bulk-form-note">
+                        * Required fields
+                    </p>
+
+                </form>
+
+            </div>
+
         </div>
+    </section>
 
 
-        <div class="bulk-form-group">
-          <label for="orderQuantity">ESTIMATED QUANTITY</label>
-
-          <input
-            type="number"
-            id="orderQuantity"
-            name="orderQuantity"
-            placeholder="e.g. 100 pouches"
-            min="1"
-          />
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <p>
+                BITEORA — Little Bites. Big Energy.
+                &bull; PKR 250 per pouch (Pack of 4 Bites)
+            </p>
         </div>
-
-
-        <div class="bulk-form-group">
-          <label for="eventDate">EVENT / REQUIRED DATE</label>
-
-          <input
-            type="date"
-            id="eventDate"
-            name="eventDate"
-          />
-        </div>
-
-
-        <div class="bulk-form-group">
-          <label for="orderDetails">TELL US MORE ABOUT YOUR REQUIREMENTS</label>
-
-          <textarea
-            id="orderDetails"
-            name="orderDetails"
-            rows="4"
-            placeholder="Tell us about your event, preferred flavours or any other requirements..."
-          ></textarea>
-        </div>
-
-
-        <button type="button" class="btn btn-pink bulk-submit-btn">
-          SEND MY ENQUIRY →
-        </button>
-
-        <p class="bulk-form-note">
-          * Required fields
-        </p>
-
-      </form>
-
-    </div>
-
-  </div>
-</section>
-
-
-<!-- FOOTER -->
-<footer>
-  <div class="container">
-    <p>
-      BITEORA — Little Bites. Big Energy.
-      &bull; PKR 250 per pouch (Pack of 4 Bites)
-    </p>
-  </div>
-</footer>
+    </footer>
 
 </body>
+
 </html>
